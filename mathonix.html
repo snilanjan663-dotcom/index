@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Mathonix | Official Website by Nilanjan Saha</title>
+
+<meta name="author" content="Nilanjan Saha">
+
+<meta name="description"
+content="Mathonix is a joining plaform created and developed by Nilanjan Saha.">
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="IaQP5MYT_R6Exi_g0bir6NuSXpKQ2P4YyVuMgDcppnU" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243a">
+
+<title>MathOLearn | Learn Mathematics with Arup Sir</title>
+
+<style>
+  
+.about-section {
+    background: #071a35;
+    color: #ffffff;
+    padding: 100px 8%;
+    overflow: hidden;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-content {
+    flex: 1;
+    animation: aboutFade 1s ease forwards;
+}
+
+.about-label {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.about-content h1 {
+    color: #ffffff;
+    font-size: clamp(35px, 5vw, 55px);
+    margin: 20px 0;
+}
+
+.about-content h1 span {
+    color: #38bdf8;
+}
+
+.about-content h3 {
+    color: #93c5fd;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    color: #cbd5e1;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.about-quote {
+    margin-top: 30px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #38bdf8;
+    letter-spacing: 2px;
+}
+
+.about-visual {
+    flex: 0.8;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.visual-circle {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0ea5e9, #1e40af);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 60px #0ea5e966;
+    animation: floating 4s ease-in-out infinite;
+}
+
+.visual-circle span {
+    font-size: 65px;
+    font-weight: bold;
+    color: white;
+}
+
+.floating-card {
+    position: absolute;
+    background: #10294b;
+    border: 1px solid #38bdf8;
+    color: #ffffff;
+    padding: 13px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    box-shadow: 0 8px 25px #00000044;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.card-one {
+    top: 20px;
+    right: 0;
+}
+
+.card-two {
+    bottom: 45px;
+    left: 0;
+    animation-delay: 0.5s;
+}
+
+.card-three {
+    bottom: 0;
+    right: 10px;
+    animation-delay: 1s;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes aboutFade {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-visual {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .about-section {
+        padding: 70px 6%;
+    }
+}
+
+:root {
+  --navy: #10243a;
+  --teal: #18a999;
+  --teal-dark: #087f78;
+  --cream: #f7f4ec;
+  --paper: #fffefa;
+  --ink: #1d2b36;
+  --muted: #667580;
+  --line: #e4e8e4;
+  --gold: #f2b84b;
+  --shadow: 0 18px 50px rgba(16,36,58,.10);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--navy);
+  color: #dce8ec;
+  font-size: 13px;
+  padding: 8px 0;
+  text-align: center;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255,254,250,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(16,36,58,.08);
+}
+
+.nav-wrap {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 850;
+  font-size: 24px;
+  color: var(--navy);
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--teal);
+  color: white;
+  font-size: 22px;
+}
+
+.brand span span {
+  color: var(--teal-dark);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #425360;
+}
+
+nav a:hover {
+  color: var(--teal-dark);
+}
+
+.nav-cta, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 21px;
+  font-weight: 750;
+  transition: .2s ease;
+  cursor: pointer;
+}
+
+.nav-cta, .btn-primary {
+  background: var(--teal);
+  color: white;
+  box-shadow: 0 8px 20px rgba(24,169,153,.2);
+}
+
+.nav-cta:hover, .btn-primary:hover {
+  background: var(--teal-dark);
+  transform: translateY(-2px);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 21px;
+  color: var(--navy);
+}
+
+/* HERO SECTION */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--cream);
+  padding: 88px 0 82px;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  right: -120px;
+  top: -190px;
+  background: rgba(24,169,153,.10);
+}
+
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  left: -120px;
+  bottom: -150px;
+  border: 42px solid rgba(242,184,75,.18);
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--teal-dark);
+  font-size: 12px;
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  margin-bottom: 20px;
+}
+
+.eyebrow:before {
+  content: "";
+  width: 25px;
+  height: 2px;
+  background: var(--teal);
+}
+
+h1 {
+  color: var(--navy);
+  font-size: clamp(42px,5.5vw,66px);
+  line-height: 1.08;
+  letter-spacing: -2.6px;
+  margin-bottom: 22px;
+}
+
+h1 em {
+  color: var(--teal-dark);
+  font-style: normal;
+}
+
+.hero-copy {
+  max-width: 570px;
+  color: #586975;
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 23px;
+  font-size: 14px;
+}
+
+.btn-outline {
+  border: 1px solid #b8c7c5;
+  color: var(--navy);
+  background: rgba(255,255,255,.55);
+}
+
+.btn-outline:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+.hero-note {
+  margin-top: 25px;
+  color: #71808a;
+  font-size: 13px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+
+.hero-note strong {
+  color: var(--navy);
+}
+
+/* HERO IMAGE CARD */
+
+.hero-visual {
+  min-height: 390px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.visual-card {
+  position: relative;
+  width: min(360px,100%);
+  min-height: 355px;
+  border-radius: 30px;
+  background: var(--navy);
+  color: white;
+  padding: 28px;
+  box-shadow: 0 28px 65px rgba(16,36,58,.22);
+  transform: rotate(2deg);
+  overflow: hidden;
+}
+
+.visual-card:after {
+  content: "∑";
+  position: absolute;
+  right: 12px;
+  bottom: -90px;
+  font-size: 280px;
+  line-height: 1;
+  color: rgba(255,255,255,.055);
+  font-weight: 800;
+}
+
+.teacher-photo {
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border: 4px solid rgba(255,255,255,.8);
+  border-radius: 25px;
+  margin-bottom: 24px;
+}
+
+.visual-card .small {
+  color: #a8c6c9;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.visual-card h2 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 7px 0 10px;
+}
+
+.visual-card p {
+  color: #d1dfe2;
+  font-size: 14px;
+  max-width: 240px;
+}
+
+.math-sticker {
+  position: absolute;
+  right: -3px;
+  top: 25px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 17px;
+  padding: 14px 18px;
+  font-weight: 900;
+  font-size: 22px;
+  transform: rotate(8deg);
+  box-shadow: var(--shadow);
+}
+
+.floating-tag {
+  position: absolute;
+  left: -12px;
+  bottom: 28px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 13px 17px;
+  box-shadow: var(--shadow);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.floating-tag span {
+  color: var(--teal-dark);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  padding: 23px 0;
+  gap: 15px;
+  text-align: center;
+}
+
+.trust-grid div {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.trust-grid strong {
+  display: block;
+  color: var(--navy);
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 82px 0;
+}
+
+.section-head {
+  max-width: 650px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.section-head .eyebrow {
+  justify-content: center;
+}
+
+.section-head h2 {
+  color: var(--navy);
+  font-size: clamp(30px,4vw,42px);
+  line-height: 1.15;
+  margin-bottom: 13px;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+/* FEATURE CARDS */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 29px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+  transition: .25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+  border-color: #c8e7e1;
+}
+
+.feature-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  background: #e8f7f3;
+  color: var(--teal-dark);
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  color: var(--navy);
+  font-size: 19px;
+  margin-bottom: 9px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PROGRAMS */
+
+.programs {
+  background: var(--cream);
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 22px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.program-card {
+  background: rgba(24,169,153,.18);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  color: #8ce2d5;
+}
+
+.program-card {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.program-label {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 99px;
+  background: rgba(24,169,153,.18);
+  color: #8ce2d5;
+  font-size: 11px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.featured .program-label {
+  background: rgba(24,169,153,.18);
+  color: #8ce2d5;
+}
+
+.program-card h3 {
+  font-size: 25px;
+  margin: 17px 0 6px;
+  color: white;
+}
+
+.featured h3 {
+  color: white;
+}
+
+.program-card .sub {
+  color: #b8c9d1;
+  font-size: 14px;
+}
+
+.featured .sub {
+  color: #b8c9d1;
+}
+
+.program-card ul {
+  list-style: none;
+  margin: 23px 0 27px;
+  display: grid;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.program-card li::before {
+  content: "✓";
+  color: #7ce0d2;
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+.featured li{
+  color: white;
+}
+
+.program-card .btn {
+  width: 100%;
+  background: var(--gold);
+  color: var(--navy);
+  border: none;
+}
+
+.featured .btn {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* YOUTUBE */
+
+.youtube-section {
+  background: white;
+}
+
+.video-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.video-copy h2 {
+  color: var(--navy);
+  font-size: clamp(30px,4vw,42px);
+  line-height: 1.15;
+  margin: 12px 0 16px;
+}
+
+.video-copy p {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.video-frame {
+  aspect-ratio: 16/9;
+  border-radius: 23px;
+  overflow: hidden;
+  background: var(--navy);
+  box-shadow: var(--shadow);
+}
+
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+  background: #edf6f3;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.contact-copy h2 {
+  color: var(--navy);
+  font-size: clamp(31px,4vw,43px);
+  line-height: 1.12;
+  margin: 12px 0 16px;
+}
+
+.contact-copy p {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.contact-info {
+  display: grid;
+  gap: 12px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.contact-info span {
+  color: var(--teal-dark);
+  margin-right: 8px;
+}
+
+/* FORM */
+
+.form-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #dceae5;
+  border-radius: 24px;
+  box-shadow: 0 16px 45px rgba(16,36,58,.07);
+}
+
+.form-card h3 {
+  color: var(--navy);
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.form-card > p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field.full {
+  grid-column: 1/-1;
+}
+
+label {
+  color: #425360;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce4e1;
+  border-radius: 11px;
+  background: #fcfdfb;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(24,169,153,.12);
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.form-hint {
+  color: #78858c;
+  font-size: 11px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--navy);
+  color: #c4d1d6;
+  padding: 27px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.footer-brand {
+  color: white;
+  font-weight: 850;
+  font-size: 18px;
+}
+
+.footer-brand span {
+  color: #55d1bd;
+}
+
+.back-top {
+  color: #8ce2d5;
+  font-weight: 700;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width:850px) {
+  .hero-grid {
+    gap: 25px;
+    grid-template-columns: 1fr .8fr;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  .video-layout, .contact-layout {
+    gap: 28px;
+  }
+}
+
+@media (max-width:700px) {
+  .nav-wrap {
+    min-height: 70px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    padding: 18px 22px 22px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 5px 0;
+  }
+
+  .hero {
+    padding: 62px 0 55px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    min-height: 340px;
+    margin-top: 5px;
+  }
+
+  .visual-card {
+    min-height: 315px;
+    width: min(340px,90%);
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .program-grid, .video-layout, .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+}
+
+@media (max-width:430px) {
+  .container {
+    width: min(100% - 28px,1120px);
+  }
+
+  h1 {
+    font-size: 43px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .form-card {
+    padding: 22px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+@keyframes stickerFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(8deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(4deg);
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    box-shadow: 0 8px 20px rgba(24,169,153,.20);
+  }
+  50% {
+    box-shadow: 0 10px 30px rgba(24,169,153,.38);
+  }
+}
+
+.hero .eyebrow,
+.hero h1,
+.hero .hero-copy,
+.hero .hero-actions,
+.hero .hero-note {
+  animation: fadeUp .75s both;
+}
+
+.hero h1 { animation-delay: .10s; }
+.hero .hero-copy { animation-delay: .20s; }
+.hero .hero-actions { animation-delay: .30s; }
+.hero .hero-note { animation-delay: .40s; }
+
+.visual-card {
+  animation: floatCard 5s ease-in-out infinite;
+}
+
+.math-sticker {
+  animation: stickerFloat 3.8s ease-in-out infinite;
+}
+
+.nav-cta {
+  animation: softPulse 3s ease-in-out infinite;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.feature-card,
+.program-card,
+.form-card,
+.video-frame {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(16,36,58,.12);
+}
+
+.feature-card:hover,
+.program-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(16, 36, 58, 0.12);
+}
+
+.video-frame:hover {
+  transform: translateY(-5px) scale(1.01);
+}
+
+.btn:active {
+  transform: scale(.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  Mathematics tuition for Classes 7–10 · Malbazar, West Bengal
+</div>
+<section>
+    
+<section class="about-section" id="about">
+    <div class="about-container">
+
+        <div class="about-content">
+            <span class="about-label">ABOUT THE CREATOR</span>
+
+            <h1>
+                Hi, I'm <span>Nilanjan Saha.</span>
+            </h1>
+
+            <h3>
+                Student | Aspiring Developer | Technology Enthusiast
+            </h3>
+
+            <p>
+                I'm a student of Don Bosco School, Oodlabari,
+                aspiring developer, and technology
+                enthusiast who loves exploring the world of
+                programming and web development.
+            </p>
+
+            <p>
+                I enjoy transforming ideas into digital experiences
+                and continuously learning new technologies.
+                From experimenting with HTML and CSS to developing
+                my programming skills in Java, Python and C++,
+                I'm always looking for opportunities to create
+                something new.
+            </p>
+
+            <p>
+                I believe creativity has no limits, and every
+                project is another step towards becoming a
+                better developer.
+            </p>
+
+            <div class="about-quote">
+                Dream. Create. Innovate.
+            </div>
+        </div>
+
+        <div class="about-visual">
+            <div class="visual-circle">
+                <span>&lt;/&gt;</span>
+            </div>
+            <div class="floating-card card-one">HTML & CSS</div>
+            <div class="floating-card card-two">Java | Python</div>
+            <div class="floating-card card-three">C++ Developer</div>
+        </div>
+
+    </div>
+</section>
+
+</section>
+
+<header>
+  <div class="container nav-wrap">
+
+    <a class="brand" href="#home">
+      <span class="brand-mark">∑</span>
+      <span>MathO<span>Learn</span></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation"
+      aria-expanded="false">☰</button>
+
+    <nav id="mainNav">
+      <a href="#about">Why MathOLearn</a>
+      <a href="#programs">Tuition Programs</a>
+      <a href="#youtube">Free Lessons</a>
+      <a class="nav-cta" href="#contact">Enquire Now ↗</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">
+        A better way to understand maths
+      </div>
+
+      <h1>
+        Make Maths<br>
+        your <em>strength.</em>
+      </h1>
+
+      <p class="hero-copy">
+        Build confidence one concept at a time with Arup Sir.
+        Clear explanations, focused practice and learning support
+        for CBSE, ICSE and West Bengal Board students in Classes 7–10.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">
+          Book a Free Demo →
+        </a>
+
+        <a class="btn btn-outline" href="#youtube">
+          Explore Free Lessons
+        </a>
+      </div>
+
+      <div class="hero-note">
+        ✦ Guidance for <strong>Classes 7–10</strong>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+
+      <div class="math-sticker">x² + y²</div>
+
+      <div class="visual-card">
+
+        <img
+          class="teacher-photo"
+          src="https://yt3.googleusercontent.com/VYfpEqboGVmBjdft6gfOzgJOoqMAfZ1oeR2Zy-cLln1ezRCyi1IsWRz45PlOIfG04PzJl-Sj2Ec=s160-c-k-c0x00ffffff-no-rj"
+          alt="MathOLearn profile">
+
+        <div class="small">Learn with clarity</div>
+
+        <h2>
+          Mathematics<br>
+          made simpler.
+        </h2>
+
+        <p>
+          Understand the logic. Practise with purpose.
+          Grow in confidence.
+        </p>
+
+      </div>
+
+      <div class="floating-tag">
+        With <span>Arup Sir</span> · MathOLearn
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+
+<div class="trust-strip">
+  <div class="container trust-grid">
+
+    <div>
+      <strong>Classes 7–10</strong>
+      School-level mathematics
+    </div>
+
+    <div>
+      <strong>CBSE · ICSE · WBBSE</strong>
+      Board-focused learning
+    </div>
+
+    <div>
+      <strong>Malbazar & Online</strong>
+      Learning support
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">The MathOLearn approach</div>
+
+      <h2>
+        Maths becomes easier when concepts make sense.
+      </h2>
+
+      <p>
+        Strong fundamentals and regular practice can make a real
+        difference. Here is what students can expect.
+      </p>
+    </div>
+
+    <div class="features">
+
+      <article class="feature-card">
+        <div class="feature-icon">✦</div>
+        <h3>Guided by Arup Sir</h3>
+        <p>
+          Learn directly from Arup Sir, trusted by hundreds of
+          students in Malbazar and online.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">▤</div>
+        <h3>Board-focused lessons</h3>
+        <p>
+          Tailored coaching for CBSE, ICSE and WBBSE syllabuses
+          to support classroom and exam preparation.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">✎</div>
+        <h3>Practice with purpose</h3>
+        <p>
+          Step-by-step doubt-clearing sessions and regular
+          practice tests to strengthen understanding.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- TUITION PROGRAMS -->
+
+<section class="programs" id="programs">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Choose your learning path</div>
+      <h2>Tuition programs</h2>
+      <p>
+        Focused support for foundational learning and board
+        examination preparation.
+      </p>
+    </div>
+
+    <div class="program-grid">
+
+      <article class="program-card">
+
+        <span class="program-label">
+          Build your foundation
+        </span>
+
+        <h3>Classes 7 & 8</h3>
+        <p class="sub">Foundation Course</p>
+
+        <ul>
+          <li>Conceptual clarity</li>
+          <li>School textbook mapping</li>
+          <li>Weekly worksheets</li>
+        </ul>
+
+        <a class="btn btn-outline" href="#contact">
+          Enquire about this batch →
+        </a>
+
+      </article>
+
+      <article class="program-card featured">
+
+        <span class="program-label">
+          Prepare with confidence
+        </span>
+
+        <h3>Classes 9 & 10</h3>
+        <p class="sub">Board Preparation</p>
+
+        <ul>
+          <li>Enjoy learning new things</li>
+          <li>Take your preparation up to next level</li>
+          <li></li>
+        </ul>
+
+        <a class="btn" href="#contact">
+          Enquire about this batch →
+        </a>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="youtube-section" id="youtube">
+  <div class="container video-layout">
+
+    <div class="video-copy">
+
+      <div class="eyebrow">Learn from anywhere</div>
+
+      <h2>
+        Keep learning beyond the classroom.
+      </h2>
+
+      <p>
+        Explore free mathematics lessons on YouTube.
+        Watch explanations, revise topics and keep practising
+        at your own pace.
+      </p>
+
+      <a class="btn btn-primary"
+         href="https://www.youtube.com"
+         target="_blank"
+         rel="noopener">
+        Visit YouTube ↗
+      </a>
+
+      <p style="font-size:12px;margin-top:14px;">
+        Search for <strong>MathOLearn</strong> on YouTube.
+      </p>
+
+    </div>
+
+    <div class="video-frame">
+
+      <iframe
+        src="https://www.youtube.com/embed/spbriMXryks"
+        title="MathOLearn mathematics lesson"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="contact-section" id="contact">
+  <div class="container contact-layout">
+
+    <div class="contact-copy">
+
+      <div class="eyebrow">Start your learning journey</div>
+
+      <h2>
+        Let's take the next step in Maths.
+      </h2>
+
+      <p>
+        Interested in joining Arup Sir's mathematics tuition?
+        Share the details and your enquiry will be prepared in WhatsApp.
+      </p>
+
+      <div class="contact-info">
+
+        <div>⌖ Malbazar, West Bengal, India</div>
+        <div>▣ Classes 7, 8, 9 and 10</div>
+        <div>✉ Enquiries through WhatsApp</div>
+
+      </div>
+    </div>
+
+    <!-- WHATSAPP FORM -->
+
+    <div class="form-card">
+
+      <h3>Student enquiry</h3>
+
+      <p>
+        Fill in the details below to continue to WhatsApp.
+      </p>
+
+      <form id="contactForm">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="studentName">Student's name</label>
+
+            <input
+              id="studentName"
+              type="text"
+              placeholder="Enter full name"
+              required>
+          </div>
+
+          <div class="field">
+            <label for="studentClass">Class</label>
+
+            <select id="studentClass" required>
+              <option value="" disabled selected>
+                Select class
+              </option>
+
+              <option value="7">Class 7</option>
+              <option value="8">Class 8</option>
+              <option value="9">Class 9</option>
+              <option value="10">Class 10</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="studentAddress">
+              Student's address
+            </label>
+
+            <input
+              id="studentAddress"
+              type="text"
+              placeholder="Enter address"
+              required>
+          </div>
+
+          <div class="field">
+            <label for="phoneNumber">
+              Parent's phone number
+            </label>
+
+            <input
+              id="phoneNumber"
+              type="tel"
+              placeholder="Enter phone number"
+              required>
+          </div>
+
+          <div class="field">
+            <label for="school">School's name</label>
+
+            <input
+              id="school"
+              type="text"
+              placeholder="Enter school name"
+              required>
+          </div>
+
+        </div>
+
+        <button
+          class="btn btn-primary form-submit"
+          type="submit">
+          Send enquiry on WhatsApp →
+        </button>
+
+        <div class="form-hint">
+          WhatsApp will open with your enquiry details ready to send.
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-inner">
+
+    <div>
+      <div class="footer-brand">
+        MathO<span>Learn</span>
+      </div>
+
+      <div>Learn clearly. Practise confidently.</div>
+    </div>
+
+    <div>
+      © 2026 MathOLearn · Mathematics tuition with Arup Sir
+    </div>
+
+    <a class="back-top" href="#home">
+      Back to top ↑
+    </a>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// SCROLL REVEAL ANIMATION
+
+const revealTargets = document.querySelectorAll(
+  "section, .trust-grid, .feature-card, .program-card, .video-frame, .form-card"
+);
+
+revealTargets.forEach((element, index) => {
+
+  element.classList.add("reveal");
+
+  if (
+    element.classList.contains("feature-card") ||
+    element.classList.contains("program-card")
+  ) {
+    element.style.transitionDelay =
+      (index % 3) * 90 + "ms";
+  }
+
+});
+
+if ("IntersectionObserver" in window) {
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+    { threshold: 0.12 }
+  );
+
+  revealTargets.forEach(element => {
+    revealObserver.observe(element);
+  });
+
+} else {
+
+  revealTargets.forEach(element => {
+    element.classList.add("visible");
+  });
+
+}
+
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const mainNav = document.getElementById("mainNav");
+
+menuBtn.addEventListener("click", () => {
+
+  const isOpen = mainNav.classList.toggle("open");
+
+  menuBtn.setAttribute(
+    "aria-expanded",
+    String(isOpen)
+  );
+
+  menuBtn.textContent = isOpen ? "×" : "☰";
+
+});
+
+mainNav.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    mainNav.classList.remove("open");
+
+    menuBtn.setAttribute(
+      "aria-expanded",
+      "false"
+    );
+
+    menuBtn.textContent = "☰";
+
+  });
+
+});
+
+
+// WHATSAPP FORM
+
+const whatsappNumber = "918918858148";
+
+document.getElementById("contactForm").addEventListener(
+  "submit",
+  function(event) {
+
+    event.preventDefault();
+
+    const name =
+      document.getElementById("studentName").value.trim();
+
+    const address =
+      document.getElementById("studentAddress").value.trim();
+
+    const parentPhone =
+      document.getElementById("phoneNumber").value.trim();
+
+    const school =
+      document.getElementById("school").value.trim();
+
+    const studentClass =
+      document.getElementById("studentClass").value;
+
+
+    const message =
+      "NEW TUITION INQUIRY - MathOLearn\n\n" +
+
+      "Student Name: " + name + "\n" +
+
+      "Student Address: " + address + "\n" +
+
+      "Parent's phone number: " + parentPhone + "\n" +
+
+      "School's Name: " + school + "\n" +
+
+      "Class: " + studentClass + "\n\n" +
+
+      "I am interested in joining Arup Sir's Mathematics tuition.";
+
+
+    const whatsappURL =
+      "https://wa.me/" +
+      whatsappNumber +
+      "?text=" +
+      encodeURIComponent(message);
+
+    window.location.href = whatsappURL;
+
+  }
+);
+
+</script>
+
+</body>
+</html>
